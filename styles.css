@@ -1625,3 +1625,38 @@ body.is-hovering-art .glow-orb {
     border-radius: 10px;
   }
 }
+
+/* ===== Professional polish ===== */
+a.btn-primary, a.btn-secondary { text-decoration: none; }
+.hero-title { text-wrap: balance; line-height: 1.08; }
+#works { scroll-margin-top: 150px; }
+
+/* ===== Phone layout ===== */
+@media (max-width: 720px) {
+  .nav-inner { gap: 0.55rem; padding: 0.6rem 1rem; }
+  .brand-mark { flex: 1; min-width: 0; }
+  .brand-name { font-size: 0.88rem; }
+  .nav-actions { gap: 0.4rem; }
+  .insta-pill span, .theme-pill span#theme-label { display: none; }
+  .insta-pill, .theme-pill { width: 38px; height: 38px; padding: 0; justify-content: center; }
+  .nav-link { white-space: nowrap; }
+  .hero-section { padding-top: 1.6rem; }
+  .hero-title { font-size: 2.2rem; }
+  .hero-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; width: 100%; }
+  .hero-metrics .metric-item { text-align: center; align-items: center; }
+  .contact-card-grid { grid-template-columns: 1fr; }
+  .contact-tile strong { overflow-wrap: anywhere; }
+
+  /* 3D ring becomes a flat swipeable slider */
+  .mode-switcher, .orbital-hint, .orbital-hud { display: none; }
+  #stage-tunnel, #stage-grid { display: none !important; }
+  #stage-orbital { display: block !important; }
+  .orbital-viewport { height: auto; padding: 0; overflow: hidden; }
+  .orbital-scene { position: static; display: block; width: 100%; height: auto; perspective: none; transform: none; }
+  .orbital-ring { position: static; margin: 0; display: flex; gap: 0.75rem; width: 100%; height: auto; padding: 1rem; transform: none !important;
+    transform-style: flat; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .orbital-card { position: relative; inset: auto; flex: 0 0 74%; aspect-ratio: 3 / 4; transform: none !important;
+    scroll-snap-align: center; backface-visibility: visible; }
+  .glow-orb { filter: blur(70px); }
+  .grain-overlay { display: none; }
+}

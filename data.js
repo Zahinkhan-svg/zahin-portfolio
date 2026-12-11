@@ -20,7 +20,7 @@ window.PORTFOLIO_DATA = {
       github: "https://github.com/Zahinkhan-svg",
       linkedin: "https://www.linkedin.com/in/zahin-muntaha-khan-245b96292"
     },
-    tagline: "Crafting evocative editorial collages, high-impact commercial campaigns, and dark-fantasy visual narratives.",
+    tagline: "I’m Zahin Muntaha Khan, a graphic designer in Dhaka with a computer science background. I make images that tell a brand’s story at a glance.",
     bio: "I am a multidisciplinary Graphic Designer and Visual Artist blending editorial typography, atmospheric photo manipulation, and commercial brand storytelling. Alongside my creative practice as @neonicezmk, I hold a B.Sc. in Computer Science and Engineering from Daffodil International University—bringing structural precision and creative technology into every visual composition."
   },
 
