@@ -194,9 +194,17 @@
       .join("");
 
     orbitalRing.querySelectorAll(".orbital-card").forEach((card) => {
+      const idx = Number(card.dataset.idx);
+      card.addEventListener("mouseenter", () => {
+        document.body.classList.add("is-hovering-art");
+        applyArtworkTheme(data.artworks[idx]);
+      });
+      card.addEventListener("mouseleave", () => {
+        document.body.classList.remove("is-hovering-art");
+      });
       card.addEventListener("click", () => {
         if (Math.abs(orbitalVelocity) < 2.2) {
-          openLightbox(Number(card.dataset.idx));
+          openLightbox(idx);
         }
       });
     });
@@ -296,7 +304,15 @@
       .join("");
 
     tunnelSpace.querySelectorAll(".tunnel-slide").forEach((slide) => {
-      slide.addEventListener("click", () => openLightbox(Number(slide.dataset.idx)));
+      const idx = Number(slide.dataset.idx);
+      slide.addEventListener("mouseenter", () => {
+        document.body.classList.add("is-hovering-art");
+        applyArtworkTheme(data.artworks[idx]);
+      });
+      slide.addEventListener("mouseleave", () => {
+        document.body.classList.remove("is-hovering-art");
+      });
+      slide.addEventListener("click", () => openLightbox(idx));
     });
   }
 
@@ -471,7 +487,13 @@
       grid.innerHTML = gridHTML;
       grid.querySelectorAll(".art-card").forEach((card) => {
         const idx = Number(card.dataset.idx);
-        card.addEventListener("mouseenter", () => applyArtworkTheme(data.artworks[idx]));
+        card.addEventListener("mouseenter", () => {
+          document.body.classList.add("is-hovering-art");
+          applyArtworkTheme(data.artworks[idx]);
+        });
+        card.addEventListener("mouseleave", () => {
+          document.body.classList.remove("is-hovering-art");
+        });
         card.addEventListener("click", () => openLightbox(idx));
       });
     });

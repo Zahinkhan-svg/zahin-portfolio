@@ -1549,3 +1549,79 @@ html[data-theme="twilight"] .lb-category {
     height: 190px;
   }
 }
+
+
+/* Official NeonIceZMK Logo Badge (Responsive & Unbreakable) */
+.brand-logo-wrap {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  background: #f3f1ed;
+  border: 1px solid var(--border-accent);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--dyn-accent) 18%, transparent);
+  transition: transform 0.25s ease, border-color 0.4s ease, box-shadow 0.4s ease;
+}
+
+.brand-mark:hover .brand-logo-wrap {
+  transform: scale(1.05);
+}
+
+.brand-logo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* Vivid Artwork-Synced Ambient Glow on Hover */
+.art-card {
+  position: relative;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s ease, box-shadow 0.4s ease;
+}
+
+.art-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--dyn-accent);
+  box-shadow: 0 22px 48px color-mix(in srgb, var(--dyn-accent) 26%, transparent), 0 0 0 1px var(--dyn-accent);
+}
+
+.orbital-card:hover {
+  border-color: var(--dyn-accent);
+  box-shadow: 0 24px 55px color-mix(in srgb, var(--dyn-accent) 34%, transparent), 0 0 0 2px var(--dyn-accent);
+}
+
+.tunnel-slide:hover {
+  border-color: var(--dyn-accent);
+  box-shadow: 0 28px 65px color-mix(in srgb, var(--dyn-accent) 35%, transparent), 0 0 0 2px var(--dyn-accent);
+}
+
+.glow-orb {
+  opacity: 0.46;
+  transition: background 0.55s ease, transform 0.55s ease, opacity 0.45s ease;
+}
+
+body.is-hovering-art .glow-orb {
+  opacity: 0.64;
+  transform: scale(1.08);
+}
+
+.adaptive-wash {
+  transition: background 0.55s ease;
+}
+
+@media (max-width: 720px) {
+  .brand-logo-wrap {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
+    border-radius: 10px;
+  }
+}
