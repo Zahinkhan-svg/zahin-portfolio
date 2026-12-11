@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="daylight">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zahin Muntaha Khan (@neonicezmk) — Graphic Designer &amp; Visual Artist</title>
+  <meta name="description" content="Portfolio of Zahin Muntaha Khan (@neonicezmk) — Graphic Designer, Visual Artist, Editorial Collage &amp; Commercial Campaign Creator." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Artwork-Adaptive Ambient Canvas -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="adaptive-wash" id="adaptive-wash"></div>
+    <div class="glow-orb orb-primary" id="orb-primary"></div>
+    <div class="glow-orb orb-secondary" id="orb-secondary"></div>
+    <div class="grain-overlay"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="nav-inner">
+      <a href="#/gallery" class="brand-mark" data-route="gallery">
+        <span class="brand-monogram">ZMK</span>
+        <div class="brand-text">
+          <span class="brand-name">Zahin Muntaha Khan</span>
+          <span class="brand-sub">@neonicezmk · Visual Studio</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <button class="nav-link active" data-route="gallery">Visual Studio</button>
+        <button class="nav-link" data-route="tech">CSE &amp; Milestones</button>
+        <button class="nav-link" data-route="about">About &amp; Contact</button>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="theme-toggle-btn" class="theme-pill" type="button" title="Switch Gallery Lighting">
+          <span class="theme-dot"></span>
+          <span id="theme-label">Twilight Mode</span>
+        </button>
+
+        <a id="nav-insta-link" href="https://www.instagram.com/neonicezmk?lqvp=bzc0eHNoZHViY3V3" target="_blank" rel="noopener noreferrer" class="insta-pill">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+          <span>@neonicezmk</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="app-root">
+    <!-- =================================================================== -->
+    <!-- PAGE 1: GRAPHIC DESIGNER & VISUAL ARTIST (PRIMARY FOCUS)            -->
+    <!-- =================================================================== -->
+    <section id="view-gallery" class="page-view active">
+      <!-- Editorial Hero -->
+      <div class="hero-section">
+        <div class="hero-copy">
+          <div class="eyebrow-badge">
+            <span class="pulse-dot"></span>
+            <span>GRAPHIC DESIGNER &amp; VISUAL ARTIST</span>
+          </div>
+          <h1 class="hero-title">
+            Crafting <em>Visual Alchemy</em> &amp; Editorial Stories.
+          </h1>
+          <p class="hero-desc" id="hero-tagline">
+            Crafting evocative editorial collages, high-impact commercial campaigns, and dark-fantasy visual narratives.
+          </p>
+
+          <div class="hero-cta-row">
+            <button class="btn-primary" id="jump-orbital-btn" type="button">
+              <span>Spin 3D Orbital Ring</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+            <button class="btn-secondary" id="jump-tunnel-btn" type="button">
+              <span>Enter Z-Zoom Tunnel</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong id="metric-count">11</strong>
+              <span>Curated Artworks</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>Color-Synced</strong>
+              <span>Adaptive Canvas</span>
+            </div>
+            <div class="metric-divider"></div>
+            <div class="metric-item">
+              <strong>@neonicezmk</strong>
+              <span>Creative Studio</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap">
+          <div class="portrait-card" id="portrait-tilt-card">
+            <div class="portrait-frame">
+              <img id="hero-portrait-img" src="assets/zahin-portrait.jpg" alt="Zahin Muntaha Khan — Graphic Designer &amp; Visual Artist" />
+            </div>
+            <div class="floating-tag tag-top">
+              <span class="tag-dot"></span> Visual Director
+            </div>
+            <div class="floating-tag tag-bottom">
+              Zahin Muntaha Khan · <strong>@neonicezmk</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Kinetic Stage -->
+      <div class="kinetic-showcase" id="kinetic-stage">
+        <div class="stage-header">
+          <div>
+            <span class="section-kicker">COLOR-ADAPTIVE EXHIBITION</span>
+            <h2 class="section-heading">Experience the Works in Motion</h2>
+          </div>
+
+          <div class="mode-switcher" role="tablist" aria-label="Gallery View Mode">
+            <button class="mode-btn active" data-mode="orbital" role="tab" aria-selected="true" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="9" ry="3.5"/></svg>
+              <span>3D Orbital</span>
+            </button>
+            <button class="mode-btn" data-mode="tunnel" role="tab" aria-selected="false" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><circle cx="12" cy="12" r="3"/></svg>
+              <span>Z-Zoom Tunnel</span>
+            </button>
+            <button class="mode-btn" data-mode="grid" role="tab" aria-selected="false" type="button">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              <span>Curated Grid</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- MODE A: 3D MOUSE & TOUCH-DRIVEN ORBITAL WHEEL -->
+        <div id="stage-orbital" class="stage-panel active">
+          <div class="orbital-viewport" id="orbital-viewport">
+            <div class="orbital-hint">Move cursor or swipe left / right to spin · Tap any work to inspect</div>
+            <div class="orbital-scene">
+              <div class="orbital-ring" id="orbital-ring"></div>
+            </div>
+            <div class="orbital-hud">
+              <button class="hud-arrow" id="orbital-prev" aria-label="Previous Artwork" type="button">&#8592;</button>
+              <div class="hud-caption">
+                <span class="hud-cat" id="orbital-active-cat">Editorial &amp; Collage</span>
+                <h3 class="hud-title" id="orbital-active-title">More Than A Woman — Avant-Garde Zine</h3>
+              </div>
+              <button class="hud-arrow" id="orbital-next" aria-label="Next Artwork" type="button">&#8594;</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODE B: INFINITE Z-DEPTH ZOOM-THROUGH TUNNEL -->
+        <div id="stage-tunnel" class="stage-panel">
+          <div class="tunnel-viewport" id="tunnel-viewport">
+            <div class="orbital-hint">Scroll, swipe, or drag slider to zoom through each design</div>
+            <div class="tunnel-space" id="tunnel-space"></div>
+            <div class="tunnel-controls">
+              <span class="tunnel-counter" id="tunnel-counter">01 / 11</span>
+              <input type="range" id="tunnel-slider" min="0" max="1000" value="0" aria-label="Zoom Depth Scrubber" />
+              <button class="tunnel-play-btn" id="tunnel-autoplay-btn" type="button">Auto Dive</button>
+            </div>
+            <div class="tunnel-caption-bar">
+              <span class="hud-cat" id="tunnel-active-cat">Editorial &amp; Collage</span>
+              <h3 class="hud-title" id="tunnel-active-title">More Than A Woman — Avant-Garde Zine</h3>
+            </div>
+          </div>
+        </div>
+
+        <!-- MODE C: FILTERABLE CURATED ARCHIVE -->
+        <div id="stage-grid" class="stage-panel">
+          <div class="filter-bar" id="category-filters"></div>
+          <div class="masonry-grid" id="artwork-grid"></div>
+        </div>
+      </div>
+
+      <!-- Always-Accessible Selected Works Strip below Kinetic Stage -->
+      <div class="archive-preview-section">
+        <div class="archive-header">
+          <div>
+            <span class="section-kicker">COMPLETE CATALOGUE</span>
+            <h2 class="section-heading">Selected Works Index</h2>
+          </div>
+          <div class="filter-bar" id="bottom-category-filters"></div>
+        </div>
+        <div class="masonry-grid" id="bottom-artwork-grid"></div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 2: CSE, AI/DATA PROJECTS & MILESTONES (DEDICATED SEPARATE PAGE)-->
+    <!-- =================================================================== -->
+    <section id="view-tech" class="page-view">
+      <div class="subpage-container">
+        <div class="subpage-header">
+          <span class="eyebrow-badge"><span class="pulse-dot"></span> ACADEMIC &amp; ENGINEERING TRACK</span>
+          <h1 class="subpage-title">Computer Science, AI Research &amp; <em>Milestones</em></h1>
+          <p class="subpage-subtitle">
+            Beyond visual design, Zahin Muntaha Khan is a Computer Science &amp; Engineering graduate from Daffodil International University with hands-on experience in Machine Learning, Data Analysis, and leadership.
+          </p>
+        </div>
+
+        <div class="sub-block">
+          <h2 class="block-title">Honors, Competitions &amp; Leadership</h2>
+          <div class="cards-grid-3" id="achievements-list"></div>
+        </div>
+
+        <div class="sub-block">
+          <h2 class="block-title">Selected Data &amp; AI Engineering Projects</h2>
+          <div class="cards-grid-3" id="tech-projects-list"></div>
+        </div>
+
+        <div class="sub-block">
+          <h2 class="block-title">Academic Background</h2>
+          <div class="cards-grid-2" id="education-list"></div>
+        </div>
+
+        <div class="sub-block">
+          <h2 class="block-title">Academic References</h2>
+          <div class="cards-grid-2" id="references-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- PAGE 3: ABOUT & CONTACT                                             -->
+    <!-- =================================================================== -->
+    <section id="view-about" class="page-view">
+      <div class="subpage-container">
+        <div class="about-split">
+          <div class="about-photo-col">
+            <div class="about-portrait-box">
+              <img src="assets/zahin-portrait.jpg" alt="Zahin Muntaha Khan" />
+            </div>
+          </div>
+          <div class="about-info-col">
+            <span class="eyebrow-badge"><span class="pulse-dot"></span> CREATIVE MANIFESTO</span>
+            <h1 class="subpage-title">Where Visual Art Meets <em>Analytical Precision</em></h1>
+            <p class="about-bio" id="about-bio-text"></p>
+
+            <div class="toolkit-box">
+              <h3>Creative &amp; Technical Toolkit</h3>
+              <div class="skill-chips">
+                <span>Adobe Photoshop</span>
+                <span>Adobe Illustrator</span>
+                <span>Editorial Collage</span>
+                <span>Brand &amp; Poster Design</span>
+                <span>Typography &amp; Layout</span>
+                <span>Canva Pro</span>
+                <span>PowerPoint Presentation</span>
+                <span>Python &amp; Data Visualization</span>
+              </div>
+            </div>
+
+            <div class="contact-card-grid">
+              <a href="https://www.instagram.com/neonicezmk?lqvp=bzc0eHNoZHViY3V3" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <span class="tile-label">Instagram Art Archive</span>
+                <strong>@neonicezmk &#8599;</strong>
+              </a>
+              <a href="mailto:khan22205101473@diu.edu.bd" class="contact-tile">
+                <span class="tile-label">Direct Email</span>
+                <strong>khan22205101473@diu.edu.bd</strong>
+              </a>
+              <a href="https://www.linkedin.com/in/zahin-muntaha-khan-245b96292" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <span class="tile-label">LinkedIn Profile</span>
+                <strong>Zahin Muntaha Khan &#8599;</strong>
+              </a>
+              <a href="https://github.com/Zahinkhan-svg" target="_blank" rel="noopener noreferrer" class="contact-tile">
+                <span class="tile-label">GitHub Repository</span>
+                <strong>github.com/Zahinkhan-svg &#8599;</strong>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p id="secret-studio-trigger" title="Zahin Muntaha Khan Studio">&copy; 2026 ZAHIN MUNTAHA KHAN (@neonicezmk). All Rights Reserved.</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/neonicezmk?lqvp=bzc0eHNoZHViY3V3" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://www.linkedin.com/in/zahin-muntaha-khan-245b96292" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Zahinkhan-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:khan22205101473@diu.edu.bd">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Screen Lightbox Inspector -->
+  <div class="lightbox-backdrop" id="lightbox" aria-hidden="true">
+    <div class="lightbox-dialog">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close Inspector" type="button">&times;</button>
+      <div class="lightbox-media">
+        <img id="lb-image" src="" alt="" />
+      </div>
+      <div class="lightbox-details">
+        <span class="lb-category" id="lb-category">Category</span>
+        <h2 class="lb-title" id="lb-title">Artwork Title</h2>
+        <p class="lb-desc" id="lb-desc"></p>
+        <div class="lb-tools" id="lb-tools"></div>
+        <div class="lb-actions">
+          <a id="lb-insta" href="https://www.instagram.com/neonicezmk?lqvp=bzc0eHNoZHViY3V3" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            View on @neonicezmk Instagram &#8599;
+          </a>
+          <div class="lb-nav-btns">
+            <button class="hud-arrow" id="lb-prev" aria-label="Previous" type="button">&#8592;</button>
+            <button class="hud-arrow" id="lb-next" aria-label="Next" type="button">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Discreet Studio Content Manager (Opened only via Ctrl+Shift+E or triple-click footer) -->
+  <aside class="studio-drawer" id="studio-drawer" aria-hidden="true">
+    <div class="studio-drawer-inner">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">CREATOR WORKSPACE</span>
+          <h3>Quick Portfolio Updater</h3>
+        </div>
+        <button class="lightbox-close" id="drawer-close" type="button">&times;</button>
+      </div>
+      <p class="drawer-note">
+        Add a new artwork or milestone below to preview it live, then click <strong>Download Updated data.js</strong> and replace <code>data.js</code> in your GitHub repo to publish permanently on Vercel.
+      </p>
+
+      <form id="add-artwork-form" class="studio-form">
+        <h4>+ Add New Design / Artwork</h4>
+        <input type="text" id="new-art-title" placeholder="Artwork Title (e.g., Velvet Eclipse — Poster)" required />
+        <select id="new-art-category">
+          <option value="Editorial & Collage">Editorial &amp; Collage</option>
+          <option value="Commercial & Campaign">Commercial &amp; Campaign</option>
+          <option value="Dark Fantasy & Illustration">Dark Fantasy &amp; Illustration</option>
+          <option value="Typography & Poster">Typography &amp; Poster</option>
+        </select>
+        <input type="text" id="new-art-filename" placeholder="Image path in assets/ (e.g., assets/12-new-design.jpg)" required />
+        <input type="file" id="new-art-file-picker" accept="image/*" />
+        <input type="text" id="new-art-tools" placeholder="Tools (comma separated: Photoshop, Illustrator)" value="Adobe Photoshop, Typography" />
+        <textarea id="new-art-desc" rows="2" placeholder="Short design story or concept note..." required></textarea>
+        <button type="submit" class="btn-primary">Add Artwork to Live Preview</button>
+      </form>
+
+      <form id="add-achievement-form" class="studio-form">
+        <h4>+ Add New Achievement / Milestone</h4>
+        <input type="text" id="new-ach-title" placeholder="Achievement Title" required />
+        <input type="text" id="new-ach-org" placeholder="Organization / Event" required />
+        <input type="text" id="new-ach-year" placeholder="Year (e.g., 2026)" value="2026" required />
+        <textarea id="new-ach-desc" rows="2" placeholder="Description..." required></textarea>
+        <button type="submit" class="btn-secondary">Add Milestone to CSE Page</button>
+      </form>
+
+      <div class="drawer-export-box">
+        <button id="export-data-js-btn" class="btn-primary" style="width:100%;" type="button">
+          Download Updated data.js for GitHub
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
