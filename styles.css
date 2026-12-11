@@ -1660,3 +1660,93 @@ a.btn-primary, a.btn-secondary { text-decoration: none; }
   .glow-orb { filter: blur(70px); }
   .grain-overlay { display: none; }
 }
+
+
+/* Concept Work Pill & Case Study Panel */
+.concept-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.22rem 0.62rem;
+  border-radius: 999px;
+  font-size: 0.67rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: color-mix(in srgb, var(--dyn-accent) 12%, var(--bg-surface-solid));
+  color: var(--dyn-accent);
+  border: 1px solid var(--border-accent);
+}
+
+html[data-theme="twilight"] .concept-pill {
+  color: var(--dyn-glow);
+}
+
+.art-card-meta-row,
+.lb-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  margin-bottom: 0.25rem;
+}
+
+.orbital-concept-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 3;
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(20, 18, 22, 0.78);
+  color: #ffffff;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.lb-case-study {
+  background: color-mix(in srgb, var(--dyn-accent) 6%, var(--bg-base));
+  border: 1px solid var(--border-accent);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 1.15rem;
+  font-size: 0.83rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+}
+
+.lb-case-study div strong {
+  color: var(--dyn-accent);
+  font-weight: 700;
+}
+
+html[data-theme="twilight"] .lb-case-study div strong {
+  color: var(--dyn-glow);
+}
+
+/* Certificate Thumbnail on CSE & Awards Page */
+.cert-thumb-link {
+  display: block;
+  margin-top: 0.85rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.cert-thumb-link:hover {
+  transform: translateY(-2px);
+  border-color: var(--dyn-accent);
+}
+
+.cert-thumb-link img {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  display: block;
+}

@@ -13,7 +13,7 @@ window.PORTFOLIO_DATA = {
     degree: "B.Sc. in Computer Science and Engineering (2022–2026)",
     location: "Mirpur 6, Dhaka, Bangladesh",
     email: "khan22205101473@diu.edu.bd",
-    phone: "+880 1707-492266",
+    cvUrl: "assets/Zahin_Muntaha_Khan_CV.pdf",
     portrait: "assets/zahin-portrait.jpg",
     socials: {
       instagram: "https://www.instagram.com/neonicezmk?lqvp=bzc0eHNoZHViY3V3",
@@ -33,7 +33,12 @@ window.PORTFOLIO_DATA = {
       image: "assets/08-more-than-a-woman.jpg",
       palette: { accent: "#9e1b24", glow: "#d94854", wash: "#f6ecec" },
       tools: ["Adobe Photoshop", "Editorial Typography", "Mixed Media"],
-      description: "High-fashion street editorial combining monochrome architectural photography, crimson geometric blocking, expressive serif hierarchy, and layered print-zine textures."
+      description: "High-fashion street editorial combining monochrome architectural photography, crimson geometric blocking, expressive serif hierarchy, and layered print-zine textures.",
+      caseStudy: {
+        brief: "Create an independent fashion-zine spread celebrating modern feminine confidence.",
+        approach: "Contrasted monochrome urban architecture against deep crimson blocking, interlocking serif headlines, and halftone print textures.",
+        result: "A bold editorial poster series adaptable across print zines and social lookbooks."
+      }
     },
     {
       id: "art-02",
@@ -47,23 +52,35 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "art-10",
-      title: "iPhone 18 Pro — Burgundy Concept",
+      title: "iPhone 18 Pro — Burgundy Edition",
       category: "Commercial & Campaign",
+      badge: "Concept Work",
       year: "2026",
       image: "assets/10-iphone-18-pro-concept.jpg",
       palette: { accent: "#7a2037", glow: "#c85a77", wash: "#f6ecef" },
       tools: ["Adobe Photoshop", "Lighting & Specular Compositing"],
-      description: "Luxury hardware key-visual exploring deep wine-burgundy anodization, brushed metallic gold typography, and radial studio rim lighting."
+      description: "Concept work exploring luxury hardware key-visuals with deep wine-burgundy anodization, brushed metallic gold typography, and radial studio rim lighting.",
+      caseStudy: {
+        brief: "Visualize a flagship smartphone launch key-visual in an unreleased deep burgundy finish.",
+        approach: "Crafted specular metallic reflections, a radial studio halo, and textured gold display typography on a dark podium.",
+        result: "Speculative commercial key-visual built for product launch banners and social teasers."
+      }
     },
     {
       id: "art-05",
       title: "BMW S1000RR — Speed & Precision",
       category: "Commercial & Campaign",
+      badge: "Concept Work",
       year: "2026",
       image: "assets/05-bmw-motorrad-concept.jpg",
       palette: { accent: "#1d5fa7", glow: "#4d94e0", wash: "#edf2f8" },
       tools: ["Adobe Photoshop", "Automotive Retouching", "Brand Layout"],
-      description: "Nocturnal motorsport campaign poster celebrating the BMW S1000RR superbike with rain-slicked reflections, M-Sport color accents, and kinetic editorial framing."
+      description: "Concept work celebrating the BMW S1000RR superbike in a nocturnal motorsport campaign with rain-slicked reflections, M-Sport color accents, and kinetic editorial framing.",
+      caseStudy: {
+        brief: "Design a high-energy nocturnal motorsport poster capturing the aggression of the BMW S1000RR.",
+        approach: "Composited wet asphalt light reflections, M-Sport tri-color geometry, and crisp typographic callouts.",
+        result: "High-contrast campaign concept suited for outdoor billboards and digital motorsport promos."
+      }
     },
     {
       id: "art-09",
@@ -89,11 +106,12 @@ window.PORTFOLIO_DATA = {
       id: "art-06",
       title: "TRESemmé Ultimate Gloss — Campaign Ad",
       category: "Commercial & Campaign",
+      badge: "Concept Work",
       year: "2026",
       image: "assets/06-tresemme-campaign.jpg",
       palette: { accent: "#b87414", glow: "#f0b44c", wash: "#fbf4e8" },
       tools: ["Adobe Photoshop", "Beauty Retouching", "Commercial Layout"],
-      description: "Warm amber-gold beauty advertisement balancing high-shine hair retouching, studio bottle staging, and refined editorial script typography."
+      description: "Concept work for a warm amber-gold beauty advertisement balancing high-shine hair retouching, studio bottle staging, and refined editorial script typography."
     },
     {
       id: "art-07",
@@ -162,16 +180,25 @@ window.PORTFOLIO_DATA = {
       description: "Built an AI-powered Viva and Academic Integrity Platform engineered for DIU BLC."
     },
     {
-      title: "Job Utsob 2024 — 3rd Position (Team Event)",
-      organization: "Daffodil International University",
-      year: "2024",
-      description: "Awarded 3rd place for structured report writing, content development, and cross-team coordination."
+      title: "Assistant Press Secretary (APS) — Certificate of Achievement",
+      organization: "DIU Computer & Programming Club (DIU CPC)",
+      year: "2025",
+      certificate: "assets/cert-cpc-aps-2025.jpg",
+      description: "Recognized for leadership, media representation, visual communication, and content writing throughout the 2025 term."
     },
     {
-      title: "Assistant Press Secretary (APS)",
-      organization: "DIU Computer Programming Club",
-      year: "Leadership",
-      description: "Led media representation, visual communication, content writing, and team coordination for club initiatives."
+      title: "Prompt Battle — Prompt Engineering Contest (Summer 2025)",
+      organization: "DIU Computer & Programming Club (DIU CPC)",
+      year: "2025",
+      certificate: "assets/cert-prompt-battle-2025.jpg",
+      description: "Awarded Certificate of Participation for creative AI prompt engineering and generative workflow execution."
+    },
+    {
+      title: "Job Utsob 2024 — 3rd Position (Team Event) & Volunteer Recognition",
+      organization: "Daffodil International University",
+      year: "2024",
+      certificate: "assets/cert-job-utsob-2024.jpg",
+      description: "Awarded 3rd place in the team report-writing competition and recognized for active event coordination during DIU Job Utsob 2024."
     }
   ],
 
@@ -184,7 +211,7 @@ window.PORTFOLIO_DATA = {
     {
       title: "SafeHerBD ML API — Safety Intelligence System",
       stack: ["Python", "FastAPI", "Scikit-learn", "BERT / TF-IDF"],
-      summary: "Engineered ML and REST API endpoints for route-risk prediction and real-time text moderation in safety workflows."
+      summary: "Engineered ML and REST API endpoints for route-risk prediction and text moderation in safety workflows."
     },
     {
       title: "Flower Detection System using Deep Learning",
@@ -193,20 +220,5 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
-  references: [
-    {
-      name: "Ms. Shayla Sharmin",
-      title: "Assistant Professor, Department of CSE",
-      institution: "Daffodil International University",
-      email: "shayla.cse@diu.edu.bd",
-      phone: "01787689999"
-    },
-    {
-      name: "Mr. Mayen Uddin Mojumdar",
-      title: "Assistant Professor, Department of CSE",
-      institution: "Daffodil International University",
-      email: "mayen.cse@diu.edu.bd",
-      phone: "+8809617901233"
-    }
-  ]
+  referencesNote: "Academic & professional references are available upon request."
 };

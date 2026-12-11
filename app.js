@@ -187,6 +187,7 @@
       .map(
         (art, idx) => `
       <div class="orbital-card" data-idx="${idx}" style="transform: rotateY(${idx * step}deg) translateZ(${radius}px);">
+        ${art.badge ? `<span class="orbital-concept-tag">${art.badge}</span>` : ""}
         <img src="${art.image}" alt="${art.title}" loading="lazy" />
         <div class="orbital-card-label">${art.title}</div>
       </div>`
@@ -473,7 +474,10 @@
             <img src="${art.image}" alt="${art.title}" loading="lazy" />
           </div>
           <div class="art-card-body">
-            <span class="art-card-cat">${art.category}</span>
+            <div class="art-card-meta-row">
+              <span class="art-card-cat">${art.category}</span>
+              ${art.badge ? `<span class="concept-pill">${art.badge}</span>` : ""}
+            </div>
             <h3 class="art-card-title">${art.title}</h3>
             <p class="art-card-desc">${art.description}</p>
           </div>
@@ -517,8 +521,30 @@
     document.getElementById("lb-image").src = art.image;
     document.getElementById("lb-image").alt = art.title;
     document.getElementById("lb-category").textContent = `${art.category} · ${art.year}`;
+    const conceptBadge = document.getElementById("lb-concept-badge");
+    if (conceptBadge) {
+      if (art.badge) {
+        conceptBadge.textContent = art.badge;
+        conceptBadge.style.display = "inline-flex";
+      } else {
+        conceptBadge.style.display = "none";
+      }
+    }
     document.getElementById("lb-title").textContent = art.title;
     document.getElementById("lb-desc").textContent = art.description;
+    const csBox = document.getElementById("lb-case-study");
+    if (csBox) {
+      if (art.caseStudy) {
+        csBox.innerHTML = `
+          <div><strong>Brief:</strong> ${art.caseStudy.brief}</div>
+          <div><strong>Approach:</strong> ${art.caseStudy.approach}</div>
+          <div><strong>Outcome:</strong> ${art.caseStudy.result}</div>
+        `;
+        csBox.style.display = "flex";
+      } else {
+        csBox.style.display = "none";
+      }
+    }
     document.getElementById("lb-tools").innerHTML = (art.tools || [])
       .map((t) => `<span>${t}</span>`)
       .join("");
@@ -554,6 +580,7 @@
         <h3>${ach.title}</h3>
         <div class="info-meta">${ach.organization}</div>
         <p>${ach.description}</p>
+        ${ach.certificate ? `<a href="${ach.certificate}" target="_blank" rel="noopener noreferrer" class="cert-thumb-link" title="View Verified Certificate"><img src="${ach.certificate}" alt="${ach.title} Certificate" loading="lazy" /></a>` : ""}
       </div>`
       )
       .join("");
@@ -582,17 +609,13 @@
       )
       .join("");
 
-    document.getElementById("references-list").innerHTML = data.references
-      .map(
-        (ref) => `
+    document.getElementById("references-list").innerHTML = `
       <div class="info-card">
-        <span class="info-badge">Academic Reference</span>
-        <h3>${ref.name}</h3>
-        <div class="info-meta">${ref.title} · ${ref.institution}</div>
-        <p>Email: ${ref.email}<br/>Phone: ${ref.phone}</p>
-      </div>`
-      )
-      .join("");
+        <span class="info-badge">Verification</span>
+        <h3>References Available on Request</h3>
+        <div class="info-meta">Department of Computer Science &amp; Engineering · Daffodil International University</div>
+        <p>${data.referencesNote || "Academic and professional references from university faculty are available upon request."}</p>
+      </div>`;
   }
 
   // ------------------------------------------------------------------------
